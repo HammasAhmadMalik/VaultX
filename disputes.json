@@ -1,0 +1,53 @@
+
+{
+    "disputes": [
+        {
+            "id": "D001",
+            "customerId": "C001",
+            "accountId": "A001",
+            "transactionId": "T001",
+            "category": "incorrect_transaction",
+            "subject": "Incorrect transaction amount",
+            "description": "Customer reports an incorrect transaction amount.",
+            "disputedAmount": 25000,
+            "status": "under_review",
+            "priority": "high",
+            "assignedTo": "U002",
+            "resolution": null,
+            "createdAt": "2026-12-15T10:00:00",
+            "resolvedAt": null
+        },
+        {
+            "id": "D002",
+            "customerId": "C002",
+            "accountId": "A003",
+            "transactionId": "T003",
+            "category": "unauthorized_transaction",
+            "subject": "Unrecognized transaction",
+            "description": "Customer does not recognize the reported transaction.",
+            "disputedAmount": 180000,
+            "status": "pending",
+            "priority": "critical",
+            "assignedTo": "U003",
+            "resolution": null,
+            "createdAt": "2026-12-18T12:30:00",
+            "resolvedAt": null
+        },
+        {
+            "id": "D003",
+            "customerId": "C001",
+            "accountId": "A002",
+            "transactionId": "T002",
+            "category": "duplicate_transaction",
+            "subject": "Possible duplicate transaction",
+            "description": "Customer reports a possible duplicate charge.",
+            "disputedAmount": 5000,
+            "status": "resolved",
+            "priority": "medium",
+            "assignedTo": "U002",
+            "resolution": "Reviewed demonstration records and closed the complaint.",
+            "createdAt": "2026-11-20T09:00:00",
+            "resolvedAt": "2026-11-22T14:00:00"
+        }
+    ]
+}

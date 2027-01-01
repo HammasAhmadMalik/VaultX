@@ -1,0 +1,83 @@
+
+{
+    "ledgerEntries": [
+        {
+            "entryId": "LE001",
+            "transactionId": "T001",
+            "accountId": "A001",
+            "entryType": "credit",
+            "amount": 25000,
+            "currency": "PKR",
+            "description": "Initial account funding",
+            "balanceBefore": 225000,
+            "balanceAfter": 250000,
+            "status": "posted",
+            "createdAt": "2026-09-10T10:30:00"
+        },
+        {
+            "entryId": "LE002",
+            "transactionId": "T002",
+            "accountId": "A002",
+            "entryType": "credit",
+            "amount": 150000,
+            "currency": "PKR",
+            "description": "Initial account funding",
+            "balanceBefore": 0,
+            "balanceAfter": 150000,
+            "status": "posted",
+            "createdAt": "2026-09-12T11:00:00"
+        },
+        {
+            "entryId": "LE003",
+            "transactionId": "T003",
+            "accountId": "A003",
+            "entryType": "credit",
+            "amount": 180000,
+            "currency": "PKR",
+            "description": "Initial account funding",
+            "balanceBefore": 0,
+            "balanceAfter": 180000,
+            "status": "posted",
+            "createdAt": "2026-09-15T09:45:00"
+        },
+        {
+            "entryId": "LE004",
+            "transactionId": "T004",
+            "accountId": "A004",
+            "entryType": "credit",
+            "amount": 320000,
+            "currency": "PKR",
+            "description": "Initial account funding",
+            "balanceBefore": 0,
+            "balanceAfter": 320000,
+            "status": "posted",
+            "createdAt": "2026-09-18T12:15:00"
+        },
+        {
+            "entryId": "LE005",
+            "transactionId": "T005",
+            "accountId": "A006",
+            "entryType": "credit",
+            "amount": 450000,
+            "currency": "PKR",
+            "description": "Initial account funding",
+            "balanceBefore": 0,
+            "balanceAfter": 450000,
+            "status": "posted",
+            "createdAt": "2026-10-05T14:20:00"
+        },
+        {
+            "entryId": "LE006",
+            "transactionId": "T006",
+            "accountId": "A007",
+            "entryType": "credit",
+            "amount": 600000,
+            "currency": "PKR",
+            "description": "Initial account funding",
+            "balanceBefore": 0,
+            "balanceAfter": 600000,
+            "status": "posted",
+            "createdAt": "2026-10-12T10:10:00"
+        }
+    ]
+}

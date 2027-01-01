@@ -1,0 +1,44 @@
+
+{
+    "approvals": [
+        {
+            "id": "AP001",
+            "transactionId": "T007",
+            "requestedBy": "U002",
+            "assignedTo": "U004",
+            "approvalLevel": "manager",
+            "amount": 250000,
+            "reason": "Transfer exceeds employee authorization limit",
+            "status": "pending",
+            "comments": "",
+            "createdAt": "2027-01-01T09:30:00",
+            "reviewedAt": null
+        },
+        {
+            "id": "AP002",
+            "transactionId": "T008",
+            "requestedBy": "U003",
+            "assignedTo": "U001",
+            "approvalLevel": "admin",
+            "amount": 750000,
+            "reason": "High-value transaction requires administrator approval",
+            "status": "pending",
+            "comments": "",
+            "createdAt": "2027-01-01T10:15:00",
+            "reviewedAt": null
+        },
+        {
+            "id": "AP003",
+            "transactionId": "T009",
+            "requestedBy": "U002",
+            "assignedTo": "U004",
+            "approvalLevel": "manager",
+            "amount": 120000,
+            "reason": "Transaction flagged for additional review",
+            "status": "approved",
+            "comments": "Verified for demonstration purposes",
+            "createdAt": "2026-12-20T11:00:00",
+            "reviewedAt": "2026-12-20T12:00:00"
+        }
+    ]
+}

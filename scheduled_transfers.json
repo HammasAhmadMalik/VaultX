@@ -1,0 +1,50 @@
+
+{
+    "scheduledTransfers": [
+        {
+            "id": "ST001",
+            "customerId": "C001",
+            "fromAccountId": "A001",
+            "beneficiaryId": "B001",
+            "amount": 10000,
+            "currency": "PKR",
+            "frequency": "monthly",
+            "scheduledDate": "2027-02-01",
+            "nextExecutionDate": "2027-02-01",
+            "endDate": "2027-12-01",
+            "status": "active",
+            "lastExecutedAt": null,
+            "createdAt": "2027-01-01T10:00:00"
+        },
+        {
+            "id": "ST002",
+            "customerId": "C002",
+            "fromAccountId": "A003",
+            "beneficiaryId": "B002",
+            "amount": 5000,
+            "currency": "PKR",
+            "frequency": "weekly",
+            "scheduledDate": "2027-01-08",
+            "nextExecutionDate": "2027-01-08",
+            "endDate": "2027-03-31",
+            "status": "active",
+            "lastExecutedAt": null,
+            "createdAt": "2027-01-01T11:00:00"
+        },
+        {
+            "id": "ST003",
+            "customerId": "C001",
+            "fromAccountId": "A002",
+            "beneficiaryId": "B003",
+            "amount": 15000,
+            "currency": "PKR",
+            "frequency": "one_time",
+            "scheduledDate": "2027-01-15",
+            "nextExecutionDate": "2027-01-15",
+            "endDate": null,
+            "status": "pending",
+            "lastExecutedAt": null,
+            "createdAt": "2027-01-01T12:00:00"
+        }
+    ]
+}

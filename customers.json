@@ -1,0 +1,68 @@
+
+[
+    {
+        "id": "C001",
+        "name": "Ali Ahmed",
+        "cnic": "35202-1234567-1",
+        "phone": "03001234567",
+        "email": "ali.ahmed@example.com",
+        "address": "Johar Town, Lahore, Pakistan",
+        "dateOfBirth": "2002-05-14",
+        "gender": "Male",
+        "kycStatus": "verified",
+        "customerStatus": "active",
+        "registrationDate": "2026-09-10"
+    },
+    {
+        "id": "C002",
+        "name": "Hamza Khan",
+        "cnic": "35202-7654321-2",
+        "phone": "03011234567",
+        "email": "hamza.khan@example.com",
+        "address": "Gulberg, Lahore, Pakistan",
+        "dateOfBirth": "2001-08-22",
+        "gender": "Male",
+        "kycStatus": "verified",
+        "customerStatus": "active",
+        "registrationDate": "2026-09-15"
+    },
+    {
+        "id": "C003",
+        "name": "Ahmed Raza",
+        "cnic": "35202-9876543-3",
+        "phone": "03021234567",
+        "email": "ahmed.raza@example.com",
+        "address": "Model Town, Lahore, Pakistan",
+        "dateOfBirth": "2003-01-09",
+        "gender": "Male",
+        "kycStatus": "pending",
+        "customerStatus": "pending",
+        "registrationDate": "2026-11-20"
+    },
+    {
+        "id": "C004",
+        "name": "Fatima Noor",
+        "cnic": "35202-4567890-4",
+        "phone": "03031234567",
+        "email": "fatima.noor@example.com",
+        "address": "DHA Phase 5, Lahore, Pakistan",
+        "dateOfBirth": "2000-03-18",
+        "gender": "Female",
+        "kycStatus": "verified",
+        "customerStatus": "active",
+        "registrationDate": "2026-10-05"
+    },
+    {
+        "id": "C005",
+        "name": "Usman Tariq",
+        "cnic": "35202-3456789-5",
+        "phone": "03041234567",
+        "email": "usman.tariq@example.com",
+        "address": "Wapda Town, Lahore, Pakistan",
+        "dateOfBirth": "1999-11-27",
+        "gender": "Male",
+        "kycStatus": "verified",
+        "customerStatus": "active",
+        "registrationDate": "2026-10-12"
+    }
+]

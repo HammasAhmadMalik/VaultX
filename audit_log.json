@@ -1,0 +1,60 @@
+
+{
+    "auditLogs": [
+        {
+            "id": "AL001",
+            "userId": "U001",
+            "action": "USER_LOGIN",
+            "entityType": "user",
+            "entityId": "U001",
+            "description": "Administrator logged into VAULTX.",
+            "ipAddress": "127.0.0.1",
+            "result": "success",
+            "timestamp": "2027-01-01T08:00:00"
+        },
+        {
+            "id": "AL002",
+            "userId": "U002",
+            "action": "ACCOUNT_VIEW",
+            "entityType": "account",
+            "entityId": "A001",
+            "description": "Employee viewed account information.",
+            "ipAddress": "127.0.0.1",
+            "result": "success",
+            "timestamp": "2027-01-01T08:30:00"
+        },
+        {
+            "id": "AL003",
+            "userId": "U004",
+            "action": "TRANSACTION_APPROVAL",
+            "entityType": "approval",
+            "entityId": "AP003",
+            "description": "Manager approved a demonstration transaction.",
+            "ipAddress": "127.0.0.1",
+            "result": "success",
+            "timestamp": "2026-12-20T12:00:00"
+        },
+        {
+            "id": "AL004",
+            "userId": "U003",
+            "action": "CUSTOMER_VERIFICATION",
+            "entityType": "customer",
+            "entityId": "C003",
+            "description": "Customer verification was reviewed.",
+            "ipAddress": "127.0.0.1",
+            "result": "pending",
+            "timestamp": "2027-01-01T11:00:00"
+        },
+        {
+            "id": "AL005",
+            "userId": "U001",
+            "action": "FRAUD_RULE_UPDATE",
+            "entityType": "fraud_rule",
+            "entityId": "FR001",
+            "description": "Administrator reviewed the large transaction detection rule.",
+            "ipAddress": "127.0.0.1",
+            "result": "success",
+            "timestamp": "2027-01-01T12:00:00"
+        }
+    ]
+}

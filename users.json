@@ -1,0 +1,138 @@
+
+[
+    {
+        "id": "U001",
+        "name": "Hammas Ahmad Malik",
+        "username": "admin",
+        "password": "Admin@123",
+        "role": "admin",
+        "permissions": [
+            "view_dashboard",
+            "manage_products",
+            "manage_limits",
+            "manage_users",
+            "manage_fraud_rules",
+            "manage_approvals",
+            "review_transactions",
+            "view_audit_logs",
+            "view_reports",
+            "manage_accounts"
+        ],
+        "status": "active"
+    },
+    {
+        "id": "U002",
+        "name": "Omair Badar Khan",
+        "username": "employee1",
+        "password": "Employee@123",
+        "role": "employee",
+        "permissions": [
+            "view_dashboard",
+            "open_accounts",
+            "verify_customers",
+            "manage_beneficiaries",
+            "process_deposits",
+            "process_withdrawals",
+            "process_transfers",
+            "manage_disputes",
+            "generate_statements"
+        ],
+        "status": "active"
+    },
+    {
+        "id": "U003",
+        "name": "Hammad Ahmad Cheema",
+        "username": "employee2",
+        "password": "Employee@123",
+        "role": "employee",
+        "permissions": [
+            "view_dashboard",
+            "open_accounts",
+            "verify_customers",
+            "manage_beneficiaries",
+            "process_deposits",
+            "process_withdrawals",
+            "process_transfers",
+            "manage_disputes",
+            "generate_statements"
+        ],
+        "status": "active"
+    },
+    {
+        "id": "U004",
+        "name": "Usman Tariq",
+        "username": "manager",
+        "password": "Manager@123",
+        "role": "manager",
+        "permissions": [
+            "view_dashboard",
+            "view_approval_queue",
+            "approve_transactions",
+            "reject_transactions",
+            "approve_loans",
+            "view_branch_performance",
+            "escalate_approvals"
+        ],
+        "status": "active"
+    },
+    {
+        "id": "U005",
+        "name": "Ali Ahmed",
+        "username": "ali",
+        "password": "Ali@123",
+        "role": "customer",
+        "customerId": "C001",
+        "permissions": [
+            "view_balance",
+            "view_transactions",
+            "manage_beneficiaries",
+            "transfer_funds",
+            "schedule_transfers",
+            "manage_limits",
+            "raise_disputes",
+            "request_account_freeze",
+            "view_statements"
+        ],
+        "status": "active"
+    },
+    {
+        "id": "U006",
+        "name": "Hamza Khan",
+        "username": "hamza",
+        "password": "Hamza@123",
+        "role": "customer",
+        "customerId": "C002",
+        "permissions": [
+            "view_balance",
+            "view_transactions",
+            "manage_beneficiaries",
+            "transfer_funds",
+            "schedule_transfers",
+            "manage_limits",
+            "raise_disputes",
+            "request_account_freeze",
+            "view_statements"
+        ],
+        "status": "active"
+    },
+    {
+        "id": "U007",
+        "name": "Ahmed Raza",
+        "username": "ahmed",
+        "password": "Ahmed@123",
+        "role": "customer",
+        "customerId": "C003",
+        "permissions": [
+            "view_balance",
+            "view_transactions",
+            "manage_beneficiaries",
+            "transfer_funds",
+            "schedule_transfers",
+            "manage_limits",
+            "raise_disputes",
+            "request_account_freeze",
+            "view_statements"
+        ],
+        "status": "active"
+    }
+]

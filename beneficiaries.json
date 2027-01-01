@@ -1,0 +1,61 @@
+
+{
+  "beneficiaries": [
+    {
+      "beneficiaryId": "B001",
+      "customerId": "C001",
+      "beneficiaryCustomerId": "C002",
+      "beneficiaryName": "Hamza Khan",
+      "beneficiaryAccountId": "A003",
+      "beneficiaryAccountNumber": "100000100003",
+      "bankName": "VAULTX Bank",
+      "nickname": "Hamza Savings",
+      "status": "active",
+      "verificationStatus": "verified",
+      "createdAt": "2026-10-01T10:00:00",
+      "coolingPeriodEndsAt": "2026-10-02T10:00:00"
+    },
+    {
+      "beneficiaryId": "B002",
+      "customerId": "C002",
+      "beneficiaryCustomerId": "C001",
+      "beneficiaryName": "Ali Ahmed",
+      "beneficiaryAccountId": "A001",
+      "beneficiaryAccountNumber": "100000100001",
+      "bankName": "VAULTX Bank",
+      "nickname": "Ali Savings",
+      "status": "active",
+      "verificationStatus": "verified",
+      "createdAt": "2026-10-03T11:30:00",
+      "coolingPeriodEndsAt": "2026-10-04T11:30:00"
+    },
+    {
+      "beneficiaryId": "B003",
+      "customerId": "C001",
+      "beneficiaryCustomerId": "C004",
+      "beneficiaryName": "Fatima Noor",
+      "beneficiaryAccountId": "A006",
+      "beneficiaryAccountNumber": "100000100006",
+      "bankName": "VAULTX Bank",
+      "nickname": "Fatima",
+      "status": "active",
+      "verificationStatus": "verified",
+      "createdAt": "2026-10-05T09:15:00",
+      "coolingPeriodEndsAt": "2026-10-06T09:15:00"
+    },
+    {
+      "beneficiaryId": "B004",
+      "customerId": "C002",
+      "beneficiaryCustomerId": null,
+      "beneficiaryName": "External Test Beneficiary",
+      "beneficiaryAccountId": null,
+      "beneficiaryAccountNumber": "002345678901",
+      "bankName": "Example External Bank",
+      "nickname": "External Account",
+      "status": "pending",
+      "verificationStatus": "pending",
+      "createdAt": "2026-11-25T10:00:00",
+      "coolingPeriodEndsAt": "2026-11-26T10:00:00"
+    }
+  ]
+}

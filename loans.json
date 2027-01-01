@@ -1,0 +1,62 @@
+
+{
+    "loans": [
+        {
+            "id": "L001",
+            "customerId": "C001",
+            "accountId": "A001",
+            "loanType": "personal",
+            "requestedAmount": 300000,
+            "approvedAmount": 0,
+            "interestRate": 15,
+            "tenureMonths": 24,
+            "monthlyInstallment": 0,
+            "purpose": "Personal expenses",
+            "employmentStatus": "employed",
+            "monthlyIncome": 100000,
+            "status": "pending",
+            "appliedAt": "2026-12-15T10:00:00",
+            "approvedBy": null,
+            "approvalDate": null,
+            "outstandingBalance": 0
+        },
+        {
+            "id": "L002",
+            "customerId": "C002",
+            "accountId": "A003",
+            "loanType": "business",
+            "requestedAmount": 1000000,
+            "approvedAmount": 0,
+            "interestRate": 18,
+            "tenureMonths": 36,
+            "monthlyInstallment": 0,
+            "purpose": "Small business expansion",
+            "employmentStatus": "self_employed",
+            "monthlyIncome": 250000,
+            "status": "under_review",
+            "appliedAt": "2026-12-20T11:30:00",
+            "approvedBy": null,
+            "approvalDate": null,
+            "outstandingBalance": 0
+        },
+        {
+            "id": "L003",
+            "customerId": "C004",
+            "accountId": "A006",
+            "loanType": "personal",
+            "requestedAmount": 200000,
+            "approvedAmount": 200000,
+            "interestRate": 14,
+            "tenureMonths": 12,
+            "monthlyInstallment": 17984,
+            "purpose": "Home improvements",
+            "employmentStatus": "employed",
+            "monthlyIncome": 150000,
+            "status": "approved",
+            "appliedAt": "2026-11-10T09:00:00",
+            "approvedBy": "U004",
+            "approvalDate": "2026-11-15T13:00:00",
+            "outstandingBalance": 200000
+        }
+    ]
+}

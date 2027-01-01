@@ -1,0 +1,56 @@
+
+{
+    "accountLimits": [
+        {
+            "accountType": "savings",
+            "minimumBalance": 5000,
+            "perTransactionLimit": 100000,
+            "dailyTransactionLimit": 200000,
+            "dailyWithdrawalLimit": 100000,
+            "dailyTransferLimit": 150000
+        },
+        {
+            "accountType": "current",
+            "minimumBalance": 5000,
+            "perTransactionLimit": 250000,
+            "dailyTransactionLimit": 500000,
+            "dailyWithdrawalLimit": 250000,
+            "dailyTransferLimit": 400000
+        },
+        {
+            "accountType": "fixed_deposit",
+            "minimumBalance": 50000,
+            "perTransactionLimit": 0,
+            "dailyTransactionLimit": 0,
+            "dailyWithdrawalLimit": 0,
+            "dailyTransferLimit": 0
+        }
+    ],
+
+    "employeeLimits": {
+        "maximumTransactionAmount": 100000,
+        "maximumDepositAmount": 200000,
+        "maximumWithdrawalAmount": 100000,
+        "maximumTransferAmount": 100000
+    },
+
+    "approvalThresholds": {
+        "employee": {
+            "maximumAmount": 100000
+        },
+        "manager": {
+            "maximumAmount": 500000
+        },
+        "admin": {
+            "maximumAmount": 2000000
+        }
+    },
+
+    "securityLimits": {
+        "maximumFailedLoginAttempts": 5,
+        "sessionTimeoutMinutes": 15,
+        "maximumTransfersPerHour": 10,
+        "maximumBeneficiariesPerCustomer": 20,
+        "newBeneficiaryCoolingPeriodHours": 24
+    }
+}

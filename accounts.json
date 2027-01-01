@@ -1,0 +1,94 @@
+
+[
+    {
+        "id": "A001",
+        "accountNumber": "100000100001",
+        "customerId": "C001",
+        "accountType": "savings",
+        "balance": 250000,
+        "availableBalance": 250000,
+        "currency": "PKR",
+        "status": "active",
+        "branch": "Lahore Main Branch",
+        "openingDate": "2026-09-10",
+        "dailyTransactionLimit": 200000
+    },
+    {
+        "id": "A002",
+        "accountNumber": "100000100002",
+        "customerId": "C001",
+        "accountType": "current",
+        "balance": 150000,
+        "availableBalance": 150000,
+        "currency": "PKR",
+        "status": "active",
+        "branch": "Lahore Main Branch",
+        "openingDate": "2026-09-12",
+        "dailyTransactionLimit": 500000
+    },
+    {
+        "id": "A003",
+        "accountNumber": "100000100003",
+        "customerId": "C002",
+        "accountType": "savings",
+        "balance": 180000,
+        "availableBalance": 180000,
+        "currency": "PKR",
+        "status": "active",
+        "branch": "Gulberg Branch",
+        "openingDate": "2026-09-15",
+        "dailyTransactionLimit": 200000
+    },
+    {
+        "id": "A004",
+        "accountNumber": "100000100004",
+        "customerId": "C002",
+        "accountType": "current",
+        "balance": 320000,
+        "availableBalance": 320000,
+        "currency": "PKR",
+        "status": "active",
+        "branch": "Gulberg Branch",
+        "openingDate": "2026-09-18",
+        "dailyTransactionLimit": 500000
+    },
+    {
+        "id": "A005",
+        "accountNumber": "100000100005",
+        "customerId": "C003",
+        "accountType": "savings",
+        "balance": 0,
+        "availableBalance": 0,
+        "currency": "PKR",
+        "status": "pending",
+        "branch": "Model Town Branch",
+        "openingDate": "2026-11-20",
+        "dailyTransactionLimit": 200000
+    },
+    {
+        "id": "A006",
+        "accountNumber": "100000100006",
+        "customerId": "C004",
+        "accountType": "savings",
+        "balance": 450000,
+        "availableBalance": 450000,
+        "currency": "PKR",
+        "status": "active",
+        "branch": "DHA Branch",
+        "openingDate": "2026-10-05",
+        "dailyTransactionLimit": 200000
+    },
+    {
+        "id": "A007",
+        "accountNumber": "100000100007",
+        "customerId": "C005",
+        "accountType": "current",
+        "balance": 600000,
+        "availableBalance": 600000,
+        "currency": "PKR",
+        "status": "active",
+        "branch": "Wapda Town Branch",
+        "openingDate": "2026-10-12",
+        "dailyTransactionLimit": 500000
+    }
+]

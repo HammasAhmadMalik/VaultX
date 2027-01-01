@@ -1,0 +1,72 @@
+
+{
+    "fraudRules": [
+        {
+            "id": "FR001",
+            "name": "Large Transaction Detection",
+            "description": "Flag unusually large transactions",
+            "condition": "transaction.amount > 500000",
+            "threshold": 500000,
+            "action": "require_admin_approval",
+            "severity": "high",
+            "enabled": true
+        },
+        {
+            "id": "FR002",
+            "name": "Rapid Transactions",
+            "description": "Detect excessive transactions within one hour",
+            "condition": "transactions_last_hour > 10",
+            "threshold": 10,
+            "action": "flag_for_review",
+            "severity": "medium",
+            "enabled": true
+        },
+        {
+            "id": "FR003",
+            "name": "Multiple Failed Logins",
+            "description": "Detect repeated unsuccessful login attempts",
+            "condition": "failed_login_attempts >= 5",
+            "threshold": 5,
+            "action": "temporarily_lock_account",
+            "severity": "high",
+            "enabled": true
+        },
+        {
+            "id": "FR004",
+            "name": "Unusual Transfer Amount",
+            "description": "Flag transfers above the normal threshold",
+            "condition": "transaction.amount > 200000",
+            "threshold": 200000,
+            "action": "require_manager_approval",
+            "severity": "medium",
+            "enabled": true
+        },
+        {
+            "id": "FR005",
+            "name": "Insufficient Balance",
+            "description": "Prevent transactions exceeding available balance",
+            "condition": "transaction.amount > account.availableBalance",
+            "threshold": 0,
+            "action": "block_transaction",
+            "severity": "critical",
+            "enabled": true
+        },
+        {
+            "id": "FR006",
+            "name": "Inactive Account Transaction",
+            "description": "Prevent transactions from inactive or frozen accounts",
+            "condition": "account.status != active",
+            "threshold": 0,
+            "action": "block_transaction",
+            "severity": "critical",
+            "enabled": true
+        }
+    ],
+    "fraudSettings": {
+        "automaticBlocking": true,
+        "manualReviewEnabled": true,
+        "maximumFailedAttempts": 5,
+        "monitoringWindowMinutes": 60,
+        "highRiskApprovalRequired": true
+    }
+}
